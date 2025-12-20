@@ -1,0 +1,210 @@
+.feed-container {
+    padding: 40px 50px;
+    background-color: #F3F4F6;
+    min-height: 100vh;
+  }
+  
+  .feed-header {
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  
+  .feed-header h2 {
+    color: #1E3A8A;
+    font-size: 2.5rem;
+  }
+  
+  /* Grid Layout for the Cards */
+  .ideas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); /* Auto-responsive */
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* The Card Design */
+  .idea-card {
+    background: white;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Soft Shadow */
+    transition: transform 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  .idea-card:hover {
+    transform: translateY(-5px); /* Floats up on hover */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  }
+  
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 12px;
+    color: #6B7280;
+  }
+  
+  .category-tag {
+    background-color: #E0F2FE;
+    color: #0284C7;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+  }
+  
+  .idea-card h3 {
+    font-size: 1.5rem;
+    color: #1F2937;
+    margin-bottom: 10px;
+  }
+  
+  .description {
+    color: #4B5563;
+    margin-bottom: 20px;
+    line-height: 1.5;
+  }
+  
+  .tags-container {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+  
+  .tag {
+    font-size: 12px;
+    color: #1E3A8A;
+    background-color: #F3F4F6;
+    padding: 4px 8px;
+    border-radius: 4px;
+  }
+  
+  .card-footer {
+    border-top: 1px solid #E5E7EB;
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .author {
+    font-weight: bold;
+    font-size: 14px;
+    color: #374151;
+  }
+  
+  .btn-delete {
+    background-color: #EF4444; /* Red */
+    color: white;
+    padding: 6px 15px;
+    border-radius: 6px;
+    font-size: 12px;
+  }
+  
+  .btn-delete:hover {
+    background-color: #DC2626;
+  }
+
+
+  /* Container for buttons */
+.action-buttons {
+    display: flex;
+    gap: 10px;
+  }
+  
+  /* Like Button Style */
+  .btn-like {
+    background-color: transparent; /* No background */
+    border: 1px solid #E5E7EB;
+    color: #EF4444; /* Red Heart Color */
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  
+  .btn-like:hover {
+    background-color: #FEF2F2; /* Very light red background */
+    border-color: #FECACA;
+    transform: scale(1.1); /* Pops up */
+  }
+
+
+  /* ... existing code ... */
+
+/* EDIT BUTTON */
+.btn-edit {
+    background: transparent;
+    border: 1px solid #F59E0B;
+    color: #F59E0B;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    margin-right: 5px;
+  }
+  
+  .btn-edit:hover {
+    background: #FFFBEB;
+  }
+  
+  /* COMMENTS SECTION */
+  .comments-section {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px dashed #E5E7EB;
+  }
+  
+  .comments-section h4 {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #374151;
+  }
+  
+  .comments-list {
+    background: #F9FAFB;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    max-height: 100px;
+    overflow-y: auto; /* Scroll if too many comments */
+  }
+  
+  .comment {
+    font-size: 13px;
+    margin-bottom: 5px;
+    color: #4B5563;
+  }
+  
+  .no-comments {
+    font-size: 12px;
+    color: #9CA3AF;
+    font-style: italic;
+  }
+  
+  .comment-input-box {
+    display: flex;
+    gap: 5px;
+  }
+  
+  .comment-input-box input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #D1D5DB;
+    border-radius: 6px;
+    font-size: 12px;
+  }
+  
+  .comment-input-box button {
+    padding: 8px 12px;
+    background-color: #1E3A8A;
+    color: white;
+    border-radius: 6px;
+    font-size: 12px;
+  }

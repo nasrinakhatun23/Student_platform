@@ -1,0 +1,138 @@
+.login-container {
+    display: flex;
+    height: 100vh; /* Takes full screen height */
+    width: 100%;
+  }
+  
+  /* --- LEFT SIDE (Visuals) --- */
+  .login-left {
+    flex: 1; /* Takes 50% width */
+    background: linear-gradient(135deg, #1E3A8A, #10B981); /* Navy to Green Gradient */
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+  }
+  
+  /* This adds a cool pattern or texture if you want, but simple gradient works too */
+  .login-left::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: url('https://www.transparenttextures.com/patterns/cubes.png'); /* Subtle texture */
+    opacity: 0.1;
+  }
+  
+  .overlay {
+    text-align: center;
+    z-index: 2;
+    padding: 40px;
+  }
+  
+  .overlay h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: white;
+  }
+  
+  .quote {
+    font-style: italic;
+    font-size: 1.5rem;
+    font-weight: 300;
+    max-width: 400px;
+  }
+  
+  /* --- RIGHT SIDE (Form) --- */
+  .login-right {
+    flex: 1; /* Takes 50% width */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+  }
+  
+  .login-card {
+    width: 100%;
+    max-width: 400px;
+    padding: 40px;
+  }
+  
+  .login-card h2 {
+    font-size: 2rem;
+    color: #1E3A8A;
+    margin-bottom: 10px;
+  }
+  
+  .subtitle {
+    color: #6B7280;
+    margin-bottom: 30px;
+  }
+  
+  .input-group {
+    margin-bottom: 20px;
+  }
+  
+  .input-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #374151;
+    margin-bottom: 5px;
+  }
+  
+  .input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+    font-size: 14px;
+  }
+  
+  .input-group input:focus {
+    outline: none;
+    border-color: #1E3A8A;
+    box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.1);
+  }
+  
+  .btn-auth {
+    width: 100%;
+    background-color: #1E3A8A; /* Blue for Login */
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+  
+  .btn-auth:hover {
+    background-color: #10B981; /* Green on hover */
+  }
+  
+  .switch-text {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #6B7280;
+  }
+  
+  .switch-text span {
+    color: #1E3A8A;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .switch-text span:hover {
+    text-decoration: underline;
+  }
+  
+  /* MOBILE RESPONSIVE: On small screens, stack them */
+  @media (max-width: 768px) {
+    .login-container {
+      flex-direction: column;
+    }
+    .login-left {
+      display: none; /* Hide the pretty picture on mobile to save space */
+    }
+  }

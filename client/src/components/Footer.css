@@ -1,0 +1,20 @@
+.footer {
+    background-color: #1F2937; /* Dark Gray */
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px; /* Push it down */
+  }
+  
+  .footer-links span {
+    margin-left: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #9CA3AF; /* Light gray text */
+  }
+  
+  .footer-links span:hover {
+    color: white;
+  }

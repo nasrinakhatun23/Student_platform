@@ -1,0 +1,116 @@
+/* The Main Bar */
+.navbar {
+    background-color: #1E3A8A; /* Navy Blue */
+    height: 100px;
+    display: flex;
+    justify-content: space-between; /* Pushes Logo left, Links right */
+    align-items: center;
+    padding: 0 50px; /* Space on sides */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Soft shadow */
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  
+  /* Logo Style */
+  .navbar-logo a {
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  
+  /* Links Container */
+  .navbar-links {
+    display: flex;
+    gap: 80px; /* Space between links */
+    align-items: center;
+  }
+  
+  /* Normal Links */
+  .navbar-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s;
+  }
+  
+  .navbar-links a:hover {
+    color: #d1d5db; /* Light gray on hover */
+  }
+  
+  /* The Green "Add Idea" Button */
+  .btn-add {
+    background-color: #10B981; /* Green */
+    padding: 8px 20px;
+    border-radius: 20px; /* Rounded corners */
+    color: white !important; /* Force white text */
+    font-weight: bold;
+  }
+  
+  .btn-add:hover {
+    background-color: #059669; /* Darker green on hover */
+    transform: scale(1.05); /* Slight pop effect */
+  }
+
+
+  /* Container for the user info */
+.user-menu {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-left: 10px;
+}
+
+/* The "Hi, Name" text */
+.welcome-text {
+  color: #E0F2FE; /* Light blue/white */
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* The Logout Button */
+.btn-logout {
+  background-color: transparent;
+  border: 1px solid #EF4444; /* Red border */
+  color: #EF4444;
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-logout:hover {
+  background-color: #EF4444;
+  color: white;
+  cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

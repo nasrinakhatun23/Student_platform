@@ -1,0 +1,41 @@
+/* GLOBAL STYLES */
+:root {
+  /* Your Color Palette */
+  --primary-blue: #1E3A8A; /* Navy Blue */
+  --accent-green: #10B981; /* Green for buttons */
+  --bg-light: #F3F4F6;     /* Light Gray Background */
+  --text-dark: #1F2937;    /* Dark Gray Text */
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif; /* Body text */
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif; /* Headings */
+  font-weight: 700;
+  color: var(--primary-blue);
+}
+
+/* Common Button Style */
+button {
+  cursor: pointer;
+  border: none;
+  font-family: 'Inter', sans-serif;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.02); /* Slight zoom effect */
+  opacity: 0.9;
+}

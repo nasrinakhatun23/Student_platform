@@ -1,0 +1,75 @@
+.home-container {
+    min-height: 80vh; /* Takes up most of the screen */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 50px;
+    background: linear-gradient(to right, #ffffff, #E0F2FE); /* Light Blue Gradient */
+  }
+  
+  .hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1200px;
+  }
+  
+  /* Left Side Text */
+  .hero-text {
+    flex: 1;
+    padding-right: 50px;
+  }
+  
+  .hero-text h1 {
+    font-size: 3.5rem; /* Big text */
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #1E3A8A;
+  }
+  
+  .highlight {
+    color: #10B981; /* Green highlight word */
+  }
+  
+  .hero-text p {
+    font-size: 1.2rem;
+    color: #4B5563;
+    margin-bottom: 30px;
+    max-width: 500px;
+  }
+  
+  .btn-start {
+    background-color: #1E3A8A; /* Navy Blue button */
+    color: white;
+    padding: 15px 40px;
+    font-size: 18px;
+    border-radius: 30px;
+    font-weight: bold;
+  }
+  
+  .btn-start:hover {
+    background-color: #10B981; /* Turns green on hover */
+  }
+  
+  /* Right Side Image */
+  .hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .hero-image img {
+    height: 450px;
+    width: 100%;
+    max-width: 400px; /* Limit image size */
+    border-radius: 20%;
+  }
+  
+
+
+
+
+
+  
+  
