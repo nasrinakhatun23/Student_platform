@@ -5,7 +5,7 @@ import './AddIdea.css';
 
 const AddIdea = () => {
   const navigate = useNavigate();
-  const location = useLocation();
+  const location = useLocation(); 
   
   // Check if we were sent here to EDIT an existing idea
   const isEditing = location.state && location.state.idea;
@@ -51,7 +51,7 @@ const AddIdea = () => {
         alert('Idea Updated Successfully! ✏️');
       } else {
         // CREATE new idea (POST)
-        await axios.post('https://student-idea-platform.onrender.com/api/ideas', dataToSend);
+        await axios.post('http://localhost:5000/api/ideas', dataToSend);
         alert('Idea Added Successfully! 🚀');
       }
       

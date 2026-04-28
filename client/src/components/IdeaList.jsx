@@ -16,7 +16,7 @@ const IdeaList = () => {
 
   const fetchIdeas = async () => {
     try {
-      const response = await axios.get('https://student-idea-platform.onrender.com/api/ideas');
+      const response = await axios.get('http://localhost:5000/api/ideas');
       setIdeas(response.data);
     } catch (error) {
       console.error("Error fetching ideas:", error);
@@ -26,7 +26,7 @@ const IdeaList = () => {
   const handleDelete = async (id) => {
     if (window.confirm("Delete this idea?")) {
         try {
-            await axios.delete(`https://student-idea-platform.onrender.com/api/ideas/${id}`);
+            await axios.delete(`http://localhost:5000/api/ideas/${id}`);
             setIdeas(ideas.filter(idea => idea._id !== id)); 
         } catch (error) {
             console.error("Error deleting:", error);
@@ -36,7 +36,7 @@ const IdeaList = () => {
 
   const handleLike = async (id) => {
     try {
-      const response = await axios.put(`https://student-idea-platform.onrender.com/api/ideas/${id}/like`);
+      const response = await axios.put(`http://localhost:5000/api/ideas/${id}/like`);
       setIdeas(ideas.map(idea => 
         idea._id === id ? { ...idea, likes: response.data.likes } : idea
       ));
@@ -61,7 +61,7 @@ const IdeaList = () => {
     if (!text) return;
 
     try {
-      const response = await axios.post(`https://student-idea-platform.onrender.com/api/ideas/${id}/comment`, {
+      const response = await axios.post(`http://localhost:5000/api/ideas/${id}/comment`, {
         text: text,
         username: "Student" // Hardcoded for now
       });

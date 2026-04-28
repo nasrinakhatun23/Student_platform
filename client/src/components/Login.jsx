@@ -24,7 +24,7 @@ const Login = () => {
     try {
       if (isLogin) {
         // --- LOG IN LOGIC ---
-        const response = await axios.post('https://student-idea-platform.onrender.com/api/auth/login', {
+        const response = await axios.post('http://localhost:5000/api/auth/login', {
             email: formData.email,
             password: formData.password
         });
@@ -38,7 +38,7 @@ const Login = () => {
 
       } else {
         // --- SIGN UP LOGIC ---
-        await axios.post('https://student-idea-platform.onrender.com/api/auth/register', formData);
+        await axios.post('http://localhost:5000/api/auth/register', formData);
         
         alert("Account Created! Please Log In now.");
         setIsLogin(true); // Switch to login mode
